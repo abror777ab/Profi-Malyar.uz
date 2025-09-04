@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профессиональные малярные услуги</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav-left">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru">RU</button>
+                        <button class="lang-btn" data-lang="uz">UZ</button>
+                    </div>
+                </div>
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M8 32L32 8M8 8L16 32L32 16" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="18" stroke="#ffffff" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text" data-translate="logo">ПРОФИ МАЛЯР</span>
+                </div>
+                <div class="nav-right">
+                    <button class="contact-btn" data-translate="contact">Связаться</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-translate="hero-title">Профессиональные малярные услуги высшего качества</h1>
+                <p class="hero-description" data-translate="hero-description">
+                    Мы предоставляем качественные малярные услуги с использованием современного оборудования 
+                    и профессиональных материалов. Гарантируем долговечность и безупречный результат.
+                </p>
+                <button class="hero-btn" data-translate="hero-btn">Заказать услугу</button>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title" data-translate="about-title">О нашем мастере</h2>
+                    <p data-translate="about-text1">
+                        Наш мастер имеет более 15 лет опыта в сфере малярных работ. 
+                        Специализируется на высококачественной покраске различных поверхностей 
+                        с использованием современных технологий и материалов.
+                    </p>
+                    <p data-translate="about-text2">
+                        Мы гарантируем профессиональный подход к каждому проекту, 
+                        соблюдение сроков и использование только качественных материалов 
+                        ведущих производителей.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label" data-translate="projects">Проектов</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label" data-translate="experience">Лет опыта</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label" data-translate="guarantee">Гарантия</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/1669754/pexels-photo-1669754.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Мастер за работой">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title" data-translate="services-title">Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M12 36L36 12M12 12L24 36L36 24" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+                            <rect x="4" y="4" width="40" height="40" rx="8" stroke="#2563EB" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-translate="service1-title">Q4 Высший уровень качества подготовки поверхности</h3>
+                    <p class="service-description" data-translate="service1-desc">
+                        Профессиональная подготовка поверхности по стандарту Q4 обеспечивает 
+                        идеально гладкую поверхность для последующей покраски.
+                    </p>
+                    <button class="service-btn" onclick="showContact()">
+                        <span data-translate="order">Заказать услугу</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="12" r="8" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M16 36V20L24 16L32 20V36" stroke="#2563EB" stroke-width="2" fill="none"/>
+                            <path d="M20 36V28H28V36" stroke="#2563EB" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-translate="service2-title">Безвоздушная покраска</h3>
+                    <p class="service-description" data-translate="service2-desc">
+                        Современная технология безвоздушного распыления обеспечивает равномерное 
+                        покрытие и экономию материалов при высокой скорости работы.
+                    </p>
+                    <button class="service-btn" onclick="showContact()">
+                        <span data-translate="order">Заказать услугу</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="8" width="32" height="32" rx="4" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M16 16L32 32M32 16L16 32" stroke="#2563EB" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="4" fill="#2563EB"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-translate="service3-title">Низкозернистое механизированное нанесение</h3>
+                    <p class="service-description" data-translate="service3-desc">
+                        Специальная технология нанесения обеспечивает идеально гладкую 
+                        текстуру и профессиональный внешний вид готовой поверхности.
+                    </p>
+                    <button class="service-btn" onclick="showContact()">
+                        <span data-translate="order">Заказать услугу</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 data-translate="contact-title">Контактная информация</h3>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M22 16.92V19.92C22 20.92 21.11 21.92 20 21.92C8.95 21.92 0 12.97 0 1.92C0 0.92 0.96 0 1.96 0H4.96C5.96 0 6.96 0.89 6.96 2V5C6.96 6 6.07 6.96 5.07 6.96H3.5C3.5 10.24 6.21 12.95 9.5 12.95V11.38C9.5 10.38 10.39 9.42 11.39 9.42H14.39C15.39 9.42 16.35 10.31 16.35 11.31V14.31C16.35 15.31 15.46 16.27 14.46 16.27H12.89C12.89 19.55 15.6 22.26 18.89 22.26V20.69C18.89 19.69 19.78 18.73 20.78 18.73H23.78C24.78 18.73 25.74 19.62 25.74 20.62V23.62C25.74 24.62 24.85 25.58 23.85 25.58H20.85C19.85 25.58 18.89 24.69 18.89 23.69V20.69" stroke="#2563EB" stroke-width="2"/>
+                    </svg>
+                    <span>+998 95 839 4777</span>
+                </div>
+                <div class="contact-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M21 10C21 17 12 23 12 23S3 17 3 10C3 7.61 4.79 5.39 7.05 4.72C8.75 4.25 10.75 4.48 12 5.5C13.25 4.48 15.25 4.25 16.95 4.72C19.21 5.39 21 7.61 21 10Z" stroke="#2563EB" stroke-width="2"/>
+                        <circle cx="12" cy="10" r="3" stroke="#2563EB" stroke-width="2"/>
+                    </svg>
+                    <span data-translate="address">г. Ташкент, Узбекистан</span>
+                </div>
+            </div>
+            <p class="contact-note" data-translate="contact-note">Звоните в любое время с 8:00 до 20:00</p>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
